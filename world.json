@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:37:54.694Z",
+  "updatedAt": "2026-12-18T23:29:58.006Z",
   "usdEgp": 54.1569,
   "weather": {
     "القاهرة": {
@@ -120,15 +120,15 @@
     "usd": {
       "ok": true,
       "rate": 54.1569,
-      "time": "2026-12-18T19:37:55.036Z"
+      "time": "2026-12-18T23:29:58.581Z"
     },
     "weather": {
-      "ok": true,
-      "count": 28
+      "ok": false,
+      "err": "HTTP 429"
     },
     "cal": {
       "ok": true,
-      "day": "الجمعة",
+      "day": "السبت",
       "isHoliday": true
     }
   }
