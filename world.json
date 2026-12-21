@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-20T23:18:12.551Z",
-  "usdEgp": 54.146,
+  "updatedAt": "2026-12-21T05:04:47.668Z",
+  "usdEgp": 54.0907,
   "weather": {
     "القاهرة": {
-      "temp": 10.7,
+      "temp": 7.8,
       "rain": false
     },
     "الجيزة": {
-      "temp": 10.6,
+      "temp": 7.7,
       "rain": false
     },
     "القليوبية": {
-      "temp": 9.2,
+      "temp": 7,
       "rain": false
     },
     "الإسكندرية": {
-      "temp": 13.4,
+      "temp": 11.8,
       "rain": false
     },
     "البحيرة": {
-      "temp": 10.3,
+      "temp": 9.1,
       "rain": false
     },
     "مطروح": {
-      "temp": 13.2,
-      "rain": false
-    },
-    "الدقهلية": {
-      "temp": 10.1,
-      "rain": false
-    },
-    "الشرقية": {
-      "temp": 9.1,
-      "rain": false
-    },
-    "الغربية": {
-      "temp": 9.8,
-      "rain": false
-    },
-    "المنوفية": {
-      "temp": 9.1,
-      "rain": false
-    },
-    "دمياط": {
-      "temp": 12.9,
-      "rain": false
-    },
-    "كفر الشيخ": {
-      "temp": 10,
-      "rain": false
-    },
-    "الفيوم": {
-      "temp": 10.2,
-      "rain": false
-    },
-    "بني سويف": {
-      "temp": 9,
-      "rain": false
-    },
-    "المنيا": {
-      "temp": 8.8,
-      "rain": false
-    },
-    "أسيوط": {
-      "temp": 10.4,
-      "rain": false
-    },
-    "سوهاج": {
       "temp": 11.2,
       "rain": false
     },
+    "الدقهلية": {
+      "temp": 9.9,
+      "rain": false
+    },
+    "الشرقية": {
+      "temp": 7.4,
+      "rain": false
+    },
+    "الغربية": {
+      "temp": 8.3,
+      "rain": false
+    },
+    "المنوفية": {
+      "temp": 6.8,
+      "rain": false
+    },
+    "دمياط": {
+      "temp": 12.8,
+      "rain": false
+    },
+    "كفر الشيخ": {
+      "temp": 9.3,
+      "rain": false
+    },
+    "الفيوم": {
+      "temp": 7.9,
+      "rain": false
+    },
+    "بني سويف": {
+      "temp": 6.6,
+      "rain": false
+    },
+    "المنيا": {
+      "temp": 5.7,
+      "rain": false
+    },
+    "أسيوط": {
+      "temp": 6.9,
+      "rain": false
+    },
+    "سوهاج": {
+      "temp": 7.3,
+      "rain": false
+    },
     "قنا": {
-      "temp": 12,
+      "temp": 7.9,
       "rain": false
     },
     "الأقصر": {
-      "temp": 12.4,
+      "temp": 9.6,
       "rain": false
     },
     "أسوان": {
-      "temp": 16,
+      "temp": 11.4,
       "rain": false
     },
     "البحر الأحمر": {
-      "temp": 16.5,
+      "temp": 15.7,
       "rain": false
     },
     "الوادي الجديد": {
-      "temp": 13.1,
+      "temp": 10.4,
       "rain": false
     },
     "مطروح_جنوب": {
-      "temp": 11.4,
+      "temp": 9.7,
       "rain": false
     },
     "شمال سيناء": {
-      "temp": 10.8,
+      "temp": 7.9,
       "rain": false
     },
     "جنوب سيناء": {
-      "temp": 13.9,
+      "temp": 12.1,
       "rain": false
     },
     "الإسماعيلية": {
-      "temp": 11.6,
+      "temp": 8.9,
       "rain": false
     },
     "السويس": {
-      "temp": 11.4,
+      "temp": 9.7,
       "rain": false
     },
     "بورسعيد": {
-      "temp": 14.5,
+      "temp": 11.5,
       "rain": false
     }
   },
@@ -119,8 +119,8 @@
   "sources": {
     "usd": {
       "ok": true,
-      "rate": 54.146,
-      "time": "2026-12-20T23:18:13.020Z"
+      "rate": 54.0907,
+      "time": "2026-12-21T05:04:48.099Z"
     },
     "weather": {
       "ok": true,
